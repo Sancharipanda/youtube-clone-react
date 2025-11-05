@@ -1,4 +1,6 @@
-const apiUrl = "AIzaSyBICrvWJw9l4w6jPXnOKXCyilh0jTQJ";
+// const apiUrl = "AIzaSyBICrvWJw9l4w6jPXnOKXCyilh0jTQJ";
+const apiUrl = `https://www.googleapis.com/youtube/v3/videos?part=snippet&chart=mostPopular&maxResults=5&key=AIzaSyBICrvWJw9l4w6jPXnOKXCyilh0jTQJ`;
+
 
 export async function sendData() {
   try {
